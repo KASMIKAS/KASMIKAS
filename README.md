@@ -55,3 +55,9 @@ I enjoy transforming data into actionable insights and building intelligent syst
 ---
 
 💡 *I’m always learning and experimenting with new technologies to grow as a Data Scientist & AI Engineer.*
+
+---
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=3cb371&height=100&section=footer" width="100%"/>
+</div>
+
